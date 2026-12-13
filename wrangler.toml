@@ -1,0 +1,13 @@
+name = "cfnew-backup"
+workers_dev = true
+main = "_worker.js"
+compatibility_date = "2026-12-12"
+keep_vars = true
+
+[vars]
+u = "cead8db5-7a6e-4f83-aee1-04a2d1b4b1ba"
+freeCpu = "no"
+
+[[kv_namespaces]]
+binding = "C"
+id = "778dd8fa7c6f493d8ff1a4b87ce019d7"
